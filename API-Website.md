@@ -1,6 +1,9 @@
 # Cloud API  
 [>>>API link](https://api.wearnotch.com/)  
 
+## Developer dashboard  
+   * [https://wearnotch.com/developers/](https://wearnotch.com/developers/)
+
 ## Base link  
    * [https://api.wearnotch.com/](https://api.wearnotch.com/)  
 
