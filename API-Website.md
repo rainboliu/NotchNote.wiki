@@ -13,4 +13,4 @@
 
 ## Attention  
    * **Should set *API key* when request any cloud api**
-   * API Key: [Dashboard](https://wearnotch.com/developers/apps/)->Credentials
+   * API Key: [Dashboard](https://wearnotch.com/developers/apps/)->View Details->Credentials
