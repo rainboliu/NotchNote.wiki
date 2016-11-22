@@ -11,6 +11,9 @@
    * [https://api.wearnotch.com/v1/license/](https://api.wearnotch.com/v1/license/)  
    * POST  
 
+## How to get app code  
+   * [https://api.wearnotch.com/v1/license/](https://api.wearnotch.com/v1/license/) -> Fiters  
+
 ## Attention  
    * **Should set *API key* when request any cloud api**
    * API Key: [Dashboard](https://wearnotch.com/developers/apps/)->View Details->Credentials
